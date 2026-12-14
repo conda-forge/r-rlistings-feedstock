@@ -3,7 +3,7 @@
 
 package:
   name: r-rlistings
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b9e7d8af65a47a3ac6bf22b4ef0055c376c22397226060cc4ae6a1e10b9fb5de
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
